@@ -1,0 +1,129 @@
+.course-card {
+  display: flex;
+  align-items: flex-start;
+  background: #f7f8fa;
+  border-radius: 16px;
+  padding: 24px;
+  min-width: 320px;
+  flex: 1 1 320px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .course-card {
+    padding: 16px 8px;
+    border-radius: 10px;
+    min-width: 0;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .course-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 2vw;
+    border-radius: 0;
+    min-width: 0;
+    gap: 6px;
+  }
+  .course-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1.2rem;
+  }
+  .continue-btn {
+    font-size: 0.95rem;
+    padding: 8px 0;
+  }
+}
+.course-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+.course-info {
+  flex: 1;
+}
+.course-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.course-name {
+  font-weight: 600;
+  color: #1a2340;
+}
+.course-code {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 2px 12px;
+  margin-left: 8px;
+}
+.course-progress {
+  display: flex;
+  justify-content: space-between;
+  color: #7b7f8a;
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+.progress-bar-bg {
+  background: #e0e3eb;
+  border-radius: 8px;
+  height: 8px;
+  width: 100%;
+  margin-bottom: 12px;
+}
+.progress-bar {
+  height: 8px;
+  border-radius: 8px;
+}
+.continue-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  width: 100%;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.continue-btn {
+  background: var(--btn-bg, #e0e7ff);
+  color: var(--btn-color, #2563eb);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-weight: 700;
+  font-size: 1.08rem;
+  cursor: pointer;
+  margin-top: 16px;
+  box-shadow: 0 2px 8px #2563eb11;
+  transition: background 0.22s, color 0.22s, box-shadow 0.22s, transform 0.18s;
+  outline: none;
+  letter-spacing: 0.01em;
+  position: relative;
+  overflow: hidden;
+}
+.continue-btn:hover, .continue-btn:focus {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 4px 16px #2563eb33;
+  transform: translateY(-2px) scale(1.03);
+}
+.continue-btn:active {
+  background: #1e40af;
+  color: #fff;
+  transform: scale(0.98);
+}
+.continue-btn:hover {
+  filter: brightness(0.97);
+}

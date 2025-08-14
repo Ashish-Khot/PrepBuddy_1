@@ -1,38 +1,61 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #f7f8fa;
   min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100vw;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: flex-start;
+  padding: 32px 0;
+  box-sizing: border-box;
 }
 
-.App-link {
-  color: #61dafb;
+
+.main-content {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+  width: 100%;
+  max-width: 1200px;
+  flex: 1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+
+@media (max-width: 1200px) {
+  .main-content {
+    max-width: 100vw;
+    padding: 0 16px;
   }
-  to {
-    transform: rotate(360deg);
+  .app-container {
+    padding: 16px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 8px;
+  }
+  .app-container {
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 0;
+  }
+  .main-content {
+    padding: 0;
+    gap: 8px;
   }
 }

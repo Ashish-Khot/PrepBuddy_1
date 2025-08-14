@@ -1,0 +1,83 @@
+.stats-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+@media (max-width: 600px) {
+  .stats-section {
+    padding: 8px 2vw;
+    border-radius: 0;
+  }
+  .stat-card {
+    padding: 14px 8px;
+    min-width: 0;
+    width: 100%;
+    gap: 10px;
+  }
+  .stats-cards {
+    gap: 8px;
+  }
+}
+.welcome {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a2340;
+  margin: 0 0 4px 0;
+}
+.wave {
+  font-size: 1.3rem;
+}
+.subtitle {
+  color: #7b7f8a;
+  margin-bottom: 28px;
+}
+.stats-cards {
+  display: flex;
+  gap: 32px;
+  margin-top: 12px;
+}
+.stat-card {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 180px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+}
+.stat-icon {
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e0e3eb;
+}
+.stat-icon.book { background: #e0e3eb; }
+.stat-icon.completed { background: #d1fae5; }
+.stat-icon.clock { background: #e0e7ff; }
+.stat-icon.assignment { background: #fef3c7; }
+.stat-label {
+  color: #7b7f8a;
+  font-size: 1rem;
+}
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a2340;
+}
+@media (max-width: 900px) {
+  .stats-cards {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .stat-card {
+    min-width: 0;
+    width: 100%;
+  }
+}

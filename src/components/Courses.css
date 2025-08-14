@@ -1,0 +1,42 @@
+.courses-section {
+  flex: 2;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+@media (max-width: 600px) {
+  .courses-section {
+    padding: 8px 2vw;
+    border-radius: 0;
+  }
+  .courses-list {
+    gap: 8px;
+  }
+}
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a2340;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.view-all {
+  color: #2563eb;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.courses-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+@media (max-width: 900px) {
+  .courses-list {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
