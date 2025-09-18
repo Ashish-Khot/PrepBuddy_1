@@ -1,0 +1,40 @@
+.module-accordion {
+  border-bottom: 1px solid #333;
+  margin-bottom: 16px;
+  background: #181818 !important;
+  border-radius: 8px;
+}
+.module-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fff !important;
+}
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #222 !important;
+  border-radius: 4px;
+  margin: 0 16px;
+  position: relative;
+}
+.progress-fill {
+  background: linear-gradient(90deg, #00c6ff, #0072ff) !important;
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+.progress-text {
+  min-width: 60px;
+  text-align: right;
+  color: #aaa;
+}
+.expand-icon {
+  margin-left: 12px;
+  font-size: 1.2rem;
+  color: #aaa;
+}

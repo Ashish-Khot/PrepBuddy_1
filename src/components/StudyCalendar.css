@@ -1,0 +1,105 @@
+/* StudyCalendar.css */
+.calendar-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(80, 80, 180, 0.07);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+.calendar-header {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #4b4b8a;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.calendar-header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+}
+.month-nav-btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  width: 2.2rem;
+  height: 2.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.month-nav-btn:hover {
+  background: #4338ca;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+.calendar-day {
+  background: linear-gradient(120deg, #e0e7ff 60%, #f8fafc 100%);
+  border-radius: 12px;
+  min-height: 70px;
+  position: relative;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border 0.2s;
+  box-shadow: 0 1px 4px rgba(80, 80, 180, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0.5rem 0.7rem 0.3rem 0.5rem;
+  border: 2px solid transparent;
+}
+.calendar-day:hover {
+  box-shadow: 0 4px 16px rgba(80, 80, 180, 0.13);
+  border: 2px solid #6366f1;
+  z-index: 2;
+}
+.calendar-day.today {
+  border: 2px solid #22d3ee;
+  background: linear-gradient(120deg, #e0e7ff 40%, #a5f3fc 100%);
+}
+.day-number {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #3b3b7a;
+}
+.event-dot {
+  width: 10px;
+  height: 10px;
+  background: #6366f1;
+  border-radius: 50%;
+  position: absolute;
+  left: 10px;
+  top: 10px;
+}
+.event-important {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  color: #ef4444;
+  font-size: 1.1rem;
+}
+.add-btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 1.2rem;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.add-btn:hover {
+  background: #4338ca;
+}
+.has-event {
+  border: 2px solid #6366f1;
+}

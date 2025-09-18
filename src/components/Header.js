@@ -1,7 +1,6 @@
-
 import React, { useRef, useState, useEffect } from "react";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faBell, faSignOutAlt, faCamera } from '@fortawesome/free-solid-svg-icons';
+import { faBell, faCamera } from '@fortawesome/free-solid-svg-icons';
 import { useAuth } from "../context/AuthContext";
 import "./Header.css";
 
@@ -58,6 +57,24 @@ function Header({ user }) {
       </div>
       <input className="search" placeholder="Search courses, lessons, or topics..." />
       <div className="header-actions">
+        <button
+          className="schedule-nav-btn"
+          style={{
+            background: 'linear-gradient(90deg, #6366f1 60%, #22d3ee 100%)',
+            color: '#fff',
+            border: 'none',
+            borderRadius: '8px',
+            padding: '0.5rem 1.1rem',
+            fontWeight: 600,
+            marginRight: '1rem',
+            cursor: 'pointer',
+            fontSize: '1rem',
+            boxShadow: '0 2px 8px rgba(80,80,180,0.08)'
+          }}
+          onClick={() => window.location.href = '/study-schedule'}
+        >
+          <span role="img" aria-label="calendar">📅</span> Study Schedule
+        </button>
         <span className="bell">
           <FontAwesomeIcon icon={faBell} />
         </span>

@@ -1,11 +1,12 @@
-
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
 import axios from "axios";
 import "./LoginRegister.css";
+import { useAuth } from "../context/AuthContext";
 
 const DEMO_IMAGE = "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80";
 
 function LoginRegister({ onLogin }) {
+  const { login } = useAuth();
   const [isLogin, setIsLogin] = useState(true);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -26,8 +27,8 @@ function LoginRegister({ onLogin }) {
         const res = await axios.post("/api/users/login", { email, password });
         if (res.data && res.data.token) {
           localStorage.setItem("token", res.data.token);
-          localStorage.setItem("user", JSON.stringify(res.data));
-          onLogin(res.data);
+          login(res.data);
+          if (onLogin) onLogin(res.data);
         }
       } else {
         const res = await axios.post("/api/users/register", { name, email, password });

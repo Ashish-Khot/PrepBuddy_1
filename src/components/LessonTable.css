@@ -1,0 +1,31 @@
+.lesson-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #222 !important;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.lesson-table th, .lesson-table td {
+  padding: 12px 8px;
+  text-align: left;
+  color: #fff !important;
+  background: #222 !important;
+}
+.lesson-table th {
+  background: #181818 !important;
+  font-weight: 600;
+}
+.lesson-table tr {
+  border-bottom: 1px solid #333 !important;
+}
+.lesson-table tr:last-child {
+  border-bottom: none !important;
+}
+.star {
+  color: #888;
+  font-size: 1.2rem;
+}
+.star.active {
+  color: #ffd700;
+}

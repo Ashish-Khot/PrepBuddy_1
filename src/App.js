@@ -1,5 +1,3 @@
-
-
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from "react-router-dom";
 import Header from "./components/Header";
@@ -7,8 +5,9 @@ import Stats from "./components/Stats";
 import Courses from "./components/Courses";
 import Activity from "./components/Activity";
 import LoginRegister from "./components/LoginRegister";
-import CourseDashboard from "./components/CourseDashboard";
-import LecturePage from "./components/LecturePage";
+import CoursePage from "./pages/CoursePage";
+import StudySchedulePage from "./pages/StudySchedulePage";
+import { useParams } from "react-router-dom";
 import { AuthProvider, useAuth } from "./context/AuthContext";
 import "./App.css";
 
@@ -20,11 +19,16 @@ function Dashboard() {
       <Header user={user} />
       <Stats user={user} />
       <div className="main-content">
-        <Courses onContinue={() => navigate("/course")} />
+        <Courses onContinue={() => navigate("/course/1")} />
         <Activity user={user} />
       </div>
     </div>
   );
+}
+
+function CoursePageWrapper() {
+  const { id } = useParams();
+  return <CoursePage courseId={id} />;
 }
 
 function AppRoutes() {
@@ -37,8 +41,8 @@ function AppRoutes() {
       {user && (
         <>
           <Route path="/" element={<Dashboard />} />
-          <Route path="/course" element={<CourseDashboard />} />
-          <Route path="/course/lecture/:id" element={<LecturePage />} />
+          <Route path="/course/:id" element={<CoursePageWrapper />} />
+          <Route path="/study-schedule" element={<StudySchedulePage />} />
           <Route path="*" element={<Navigate to="/" />} />
         </>
       )}

@@ -1,13 +1,14 @@
 .course-card {
   display: flex;
   align-items: flex-start;
-  background: #f7f8fa;
-  border-radius: 16px;
+  background: #23272f !important;
+  border-radius: 12px;
   padding: 24px;
   min-width: 320px;
   flex: 1 1 320px;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
   gap: 18px;
+  margin-bottom: 32px;
 }
 
 @media (max-width: 900px) {
@@ -28,52 +29,8 @@
     min-width: 0;
     gap: 6px;
   }
-  .course-icon {
-    width: 36px;
-    height: 36px;
-    font-size: 1.2rem;
-  }
-  .continue-btn {
-    font-size: 0.95rem;
-    padding: 8px 0;
-  }
-}
-.course-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2rem;
-}
-.course-info {
-  flex: 1;
-}
-.course-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 6px;
-}
-.course-name {
-  font-weight: 600;
-  color: #1a2340;
-}
-.course-code {
-  color: #fff;
-  font-size: 0.9rem;
-  font-weight: 600;
-  border-radius: 8px;
-  padding: 2px 12px;
-  margin-left: 8px;
-}
-.course-progress {
-  display: flex;
-  justify-content: space-between;
-  color: #7b7f8a;
-  font-size: 0.98rem;
-  margin-bottom: 6px;
+
+  /* Removed broken/duplicate/trailing CSS and unmatched braces. All new styles are above. */
 }
 .progress-bar-bg {
   background: #e0e3eb;
@@ -126,4 +83,17 @@
 }
 .continue-btn:hover {
   filter: brightness(0.97);
+}
+.course-card h2 {
+  margin-bottom: 16px;
+  color: #00c6ff !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.course-progress {
+  display: flex;
+  gap: 18px;
+  color: #7b7f8a;
+  font-size: 0.98rem;
+  margin-bottom: 6px;
 }

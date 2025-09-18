@@ -1,0 +1,243 @@
+.course-page {
+  display: flex;
+  gap: 32px;
+  padding: 32px 5vw;
+  background: #f6f8fc;
+  min-height: 100vh;
+}
+.course-main {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.course-overview-card, .course-content-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px;
+}
+.course-overview-card {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+.course-video-thumb {
+  background: linear-gradient(135deg, #2563eb 60%, #1cb5e0 100%);
+  border-radius: 16px;
+  width: 320px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  position: relative;
+}
+.play-btn {
+  background: #fff;
+  color: #2563eb;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background 0.2s;
+}
+.play-btn:hover {
+  background: #2563eb;
+  color: #fff;
+}
+.video-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.video-duration {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+.course-overview h2 {
+  margin: 0 0 8px 0;
+}
+.instructor {
+  color: #2563eb;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.course-rating {
+  color: #f7b731;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.course-stats {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+  font-size: 1.08rem;
+}
+.course-content-card h3 {
+  margin-bottom: 18px;
+}
+.lesson-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #f7f8fa;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.lesson-item.active, .lesson-item:hover {
+  background: #eaf1ff;
+}
+.lesson-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e0e3eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+.lesson-icon.video { background: #34c759; color: #fff; }
+.lesson-icon.quiz { background: #f7b731; color: #fff; }
+.lesson-icon.lab { background: #2563eb; color: #fff; }
+.lesson-title { flex: 1; font-weight: 500; }
+.lesson-duration { color: #7b7f8a; font-size: 0.98rem; }
+.start-btn {
+  background: linear-gradient(90deg, #2563eb 60%, #1cb5e0 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.start-btn:hover {
+  background: #1cb5e0;
+}
+.lesson-player-modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.lesson-player {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 400px;
+}
+.lesson-info {
+  margin-top: 18px;
+  text-align: center;
+}
+.course-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.progress-card, .resources-card, .achievements-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+.progress-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.progress-bar-bg {
+  background: #e0e3eb;
+  border-radius: 8px;
+  height: 10px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+.progress-bar {
+  background: linear-gradient(90deg, #2563eb 60%, #1cb5e0 100%);
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.4s;
+}
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.98rem;
+  color: #7b7f8a;
+}
+.resources-card h4, .achievements-card h4 {
+  margin-bottom: 12px;
+}
+.resources-card ul, .achievements-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+.resources-card li, .achievements-card li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.resources-card a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+.resources-card a:hover {
+  text-decoration: underline;
+}
+.play-game-btn {
+  background: linear-gradient(90deg, #f72585 60%, #7209b7 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  width: 100%;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin-top: 8px;
+  transition: background 0.18s;
+}
+.play-game-btn:hover {
+  background: #7209b7;
+}
+.achievements-card li.unlocked {
+  color: #34c759;
+  font-weight: 600;
+}
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 80px;
+}

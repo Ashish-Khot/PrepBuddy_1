@@ -1,9 +1,29 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
+import API from "../api";
 import "./Stats.css";
 
 
 function Stats({ user }) {
-  // You can fetch more stats from backend if needed
+  const [stats, setStats] = useState({
+    coursesInProgress: 0,
+    coursesCompleted: 0,
+    testsAttempted: 0,
+    scheduleCount: 0,
+    achievements: 0,
+  });
+
+  useEffect(() => {
+    const fetchStats = async () => {
+      try {
+        const res = await API.get("/users/me/stats");
+        setStats(res.data);
+      } catch (err) {
+        console.error("Failed to fetch stats", err);
+      }
+    };
+    fetchStats();
+  }, []);
+
   return (
     <section className="stats-section">
       <h2 className="welcome">Welcome back, {user?.name || 'User'}! <span className="wave">👋</span></h2>
@@ -12,29 +32,36 @@ function Stats({ user }) {
         <div className="stat-card">
           <div className="stat-icon book">📚</div>
           <div>
-            <div className="stat-label">Total Courses</div>
-            <div className="stat-value">{user?.enrolledCourses?.length ?? 0}</div>
+            <div className="stat-label">Courses In Progress</div>
+            <div className="stat-value">{stats.coursesInProgress}</div>
           </div>
         </div>
         <div className="stat-card">
-          <div className="stat-icon completed">🟢</div>
+          <div className="stat-icon completed">✅</div>
           <div>
-            <div className="stat-label">Completed</div>
-            <div className="stat-value">{user?.progress?.reduce((acc, p) => acc + (p.completedLessons?.length || 0), 0) ?? 0}</div>
+            <div className="stat-label">Courses Completed</div>
+            <div className="stat-value">{stats.coursesCompleted}</div>
           </div>
         </div>
         <div className="stat-card">
-          <div className="stat-icon clock">⏰</div>
+          <div className="stat-icon quiz">📝</div>
           <div>
-            <div className="stat-label">Hours Studied</div>
-            <div className="stat-value">{user?.hoursStudied ?? 0}</div>
+            <div className="stat-label">Tests Attempted</div>
+            <div className="stat-value">{stats.testsAttempted}</div>
           </div>
         </div>
         <div className="stat-card">
-          <div className="stat-icon assignment">📄</div>
+          <div className="stat-icon calendar">📅</div>
           <div>
-            <div className="stat-label">Assignments</div>
-            <div className="stat-value">{user?.assignmentsCompleted ?? 0}</div>
+            <div className="stat-label">Study Events</div>
+            <div className="stat-value">{stats.scheduleCount}</div>
+          </div>
+        </div>
+        <div className="stat-card">
+          <div className="stat-icon trophy">🏆</div>
+          <div>
+            <div className="stat-label">Achievements</div>
+            <div className="stat-value">{stats.achievements}</div>
           </div>
         </div>
       </div>
